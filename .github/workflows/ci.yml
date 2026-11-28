@@ -22,12 +22,12 @@ jobs:
       # dev against their dev.
       - uses: actions/checkout@v7
         with:
-          repository: BaoTNguyen/arteries
+          repository: BaoTNguyen/arteries-python
           ref: ${{ github.base_ref == 'main' && 'main' || 'dev' }}
           path: arteries
       - uses: actions/checkout@v7
         with:
-          repository: BaoTNguyen/capillaries
+          repository: BaoTNguyen/capillaries-python
           ref: ${{ github.base_ref == 'main' && 'main' || 'dev' }}
           path: capillaries
 

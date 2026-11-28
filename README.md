@@ -1,6 +1,6 @@
 # About
 
-heart is part of [vascular](https://github.com/BaoTNguyen/vascular), the software factory
+heart is part of [vascular](https://github.com/BaoTNguyen/vascular-v1), the software factory
 monorepo. This repo acts as the runtime that runs coding agents and checks their work
 against real test suites.
 
@@ -141,7 +141,7 @@ which is the real inbox. A test that needs a specific journal sets it with
 `monkeypatch` inside the test.
 
 heart stands alone. Installed as part of
-[vascular](https://github.com/BaoTNguyen/vascular), its workers also share memory.
+[vascular](https://github.com/BaoTNguyen/vascular-v1), its workers also share memory.
 
 ## Daily use
 
